@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Gnu (damagedgold)
 
-<!--
-**damagedgold/damagedgold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hand-draw pixel art icons for game development — **20,000+ icons** so far, in 80+ themed sets.
 
-Here are some ideas to get you started:
+Every set is drawn so the same subject keeps the same look across sizes:
+**16×16 / 24×24 / 32×32**, with a consistent palette and outline style.
+If you need food, weapons, potions, gems, tools, or everyday items for your RPG,
+there is a good chance the set already exists.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where to look
+
+- **Catalog (English, searchable):** https://damagedgold.cloudfree.jp/index.php?lang=en
+  Free sets can be downloaded directly from the site.
+- **Paid sets on BOOTH:** https://damagedgold.booth.pm/
+  Individual sets, mostly ¥500–¥1,000.
+
+## License
+
+Each set has its own license terms (free sets and paid sets differ).
+Please check the terms linked from each material page on the catalog site
+before use. Please do not redistribute the materials themselves,
+or use them to train AI models.
+
+## About
+
+Pixel art materials have been my main work for about ten years.
+I keep adding new themed sets — the catalog search is the fastest way
+to check whether a subject already exists.
+
