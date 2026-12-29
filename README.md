@@ -1,6 +1,6 @@
 # Hi, I'm Gnu (damagedgold)
 
-I hand-draw pixel art icons for game development — **20,000+ icons** so far, in 80+ themed sets.
+I hand-draw pixel art icons for game development — 20,000+ icons so far, in 80+ themed sets, all drawn by hand since 2016. No AI-generated content.
 
 Every set is drawn so the same subject keeps the same look across sizes:
 **16×16 / 24×24 / 32×32**, with a consistent palette and outline style.
