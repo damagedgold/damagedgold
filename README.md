@@ -11,7 +11,7 @@ there is a good chance the set already exists.
 
 - **Catalog (English, searchable):** https://damagedgold.cloudfree.jp/index.php?lang=en
   Free sets can be downloaded directly from the site.
-- **Free sets on GitHub:**[gnu-materials-free-pixel-art-icons](https://github.com/damagedgold/gnu-materials-free-pixel-art-icons) — 49 free sets, downloadable as ZIP files with previews.
+- **Free sets on GitHub:**[gnu-materials-free-pixel-art-icons](https://github.com/damagedgold/gnu-materials-free-pixel-art-icons) — 49 free sets, 2,500+ hand-drawn icons, downloadable as ZIP files with previews.
 - **Paid sets on BOOTH:** https://damagedgold.booth.pm/
   Individual sets, mostly ¥500–¥1,000.
 
