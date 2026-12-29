@@ -11,8 +11,10 @@ there is a good chance the set already exists.
 
 - **Catalog (English, searchable):** https://damagedgold.cloudfree.jp/index.php?lang=en
   Free sets can be downloaded directly from the site.
+- **GitHub repository:**[gnu-materials-free-pixel-art-icons](https://github.com/damagedgold/gnu-materials-free-pixel-art-icons)The free set can also be downloaded from this repository.
 - **Paid sets on BOOTH:** https://damagedgold.booth.pm/
   Individual sets, mostly ¥500–¥1,000.
+
 
 ### Buying on BOOTH
 
