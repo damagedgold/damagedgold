@@ -14,6 +14,16 @@ there is a good chance the set already exists.
 - **Paid sets on BOOTH:** https://damagedgold.booth.pm/
   Individual sets, mostly ¥500–¥1,000.
 
+### Buying on BOOTH
+
+BOOTH product descriptions are in Japanese for now — English
+descriptions are planned. In the meantime, the BOOTH interface
+itself can be switched to English from the language menu.
+Pick a set in the English catalog above, follow its BOOTH link,
+sign in with a pixiv account, and pay by card or PayPal where available.
+Prices are in Japanese yen. After payment, the download appears
+in your BOOTH purchase history / library.
+
 ## License
 
 Each set has its own license terms (free sets and paid sets differ).
